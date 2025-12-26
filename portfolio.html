@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sajjad Patel - Web Developer Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f4f6f8;
+      color: #0A2A6C;
+      scroll-behavior: smooth;
+    }
+    a { text-decoration: none; }
+    
+    /* Navbar */
+    .navbar { background-color: #0A2A6C !important; }
+    .nav-link { color: #fff !important; font-weight: 500; transition: 0.3s; }
+    .nav-link:hover { color: #FFD700 !important; }
+
+    /* Hero Section */
+    #home {
+      background: linear-gradient(rgba(10,42,108,0.85), rgba(10,42,108,0.85)), url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1920') no-repeat center center;
+      background-size: cover;
+      height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-align: center;
+      padding: 0 15px;
+    }
+    #home h1 { font-size: 3rem; font-weight: 700; margin-bottom: 15px; }
+    #home p { font-size: 1.3rem; margin-bottom: 25px; }
+    .cta-btn {
+      background: #FFD700;
+      color: #0A2A6C;
+      padding: 14px 35px;
+      border-radius: 50px;
+      font-weight: 600;
+      transition: all 0.3s;
+    }
+    .cta-btn:hover { background: #FFA500; color: #fff; transform: scale(1.05); }
+
+    /* About Section */
+    #about { padding: 100px 15px; background-color: #fff; text-align: center; }
+    #about img { border-radius: 50%; box-shadow: 0 15px 35px rgba(0,0,0,0.2); max-width: 200px; margin-bottom: 25px; }
+    #about h2 { font-weight: 700; margin-bottom: 20px; }
+    #about p { font-size: 1.1rem; line-height: 1.7; color: #333; max-width: 700px; margin: auto; }
+
+    /* Projects Section */
+    #projects { padding: 100px 15px; background-color: #f9fafc; }
+    #projects h2 { text-align: center; margin-bottom: 60px; font-weight: 700; }
+    .project-card {
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      transition: transform 0.3s, box-shadow 0.3s;
+      background-color: #fff;
+    }
+    .project-card:hover { transform: translateY(-5px); box-shadow: 0 12px 25px rgba(0,0,0,0.25); }
+    .project-card img { width: 100%; height: 200px; object-fit: cover; }
+    .project-card h5 { margin-top: 15px; font-weight: 600; color: #0A2A6C; }
+    .project-card p { color: #555; font-size: 0.95rem; }
+
+    /* Skills Section */
+    #skills { padding: 100px 15px; text-align: center; }
+    #skills h2 { margin-bottom: 60px; font-weight: 700; }
+    .skill-bar { margin-bottom: 25px; }
+    .skill-title { font-weight: 600; margin-bottom: 8px; }
+    .progress { height: 20px; border-radius: 10px; background-color: #ddd; }
+    .progress-bar { background-color: #0A2A6C; font-weight: 500; }
+
+    /* Contact Section */
+    #contact { padding: 100px 15px; background-color: #fff; text-align: center; }
+    #contact h2 { font-weight: 700; margin-bottom: 40px; }
+    #contact p { font-size: 1.1rem; margin: 8px 0; }
+    #contact a { color: #0A2A6C; transition: 0.3s; }
+    #contact a:hover { color: #FFD700; }
+
+    /* Footer */
+    footer {
+      background-color: #0A2A6C;
+      color: #FFD700;
+      text-align: center;
+      padding: 20px 0;
+      font-weight: 500;
+    }
+
+    @media(max-width: 768px){
+      #home h1 { font-size: 2.2rem; }
+      #home p { font-size: 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#home">Sajjad Patel</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home">
+  <div>
+    <h1>Hello, I'm Sajjad Patel</h1>
+    <p>Web Developer | Frontend Enthusiast | Problem Solver</p>
+    <a href="#contact" class="cta-btn">Hire Me</a>
+  </div>
+</section>
+
+<!-- About Section -->
+<section id="about">
+  <div class="container">
+    <img src="https://media.licdn.com/dms/image/v2/D4D03AQGZLTer8hqksg/profile-displayphoto-shrink_200_200/B4DZTgiQG6HAAY-/0/1738933864246?e=2147483647&v=beta&t=8T3OmAZMqjA8pVYn-wfi9UIp_PC-4CvRyKF9PdwKAaY" alt="Sajjad Patel">
+    <h2>About Me</h2>
+    <p>I'm Sajjad Patel, a professional web developer specializing in creating responsive, modern, and user-friendly websites. I focus on clean code, interactive designs, and excellent user experience.</p>
+  </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects">
+  <div class="container">
+    <h2>My Projects</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="project-card">
+          <img src="https://images.unsplash.com/photo-1581091215367-3b38d7a90a88?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="Project 1">
+          <div class="p-3">
+            <h5>Portfolio Website</h5>
+            <p>Responsive portfolio website using HTML, CSS, and Bootstrap.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="project-card">
+          <img src="https://images.unsplash.com/photo-1593642532871-8b12e02d091c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="Project 2">
+          <div class="p-3">
+            <h5>E-commerce Landing Page</h5>
+            <p>Modern UI and smooth UX landing page for an online store.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="project-card">
+          <img src="https://images.unsplash.com/photo-1581092337620-7d1d7550f302?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400" alt="Project 3">
+          <div class="p-3">
+            <h5>Interactive Web App</h5>
+            <p>JavaScript-based application with API integration.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills">
+  <div class="container">
+    <h2>Skills</h2>
+    <div class="row justify-content-center">
+      <div class="col-md-4 skill-bar">
+        <p class="skill-title">HTML & CSS</p>
+        <div class="progress">
+          <div class="progress-bar" style="width: 90%;">90%</div>
+        </div>
+      </div>
+      <div class="col-md-4 skill-bar">
+        <p class="skill-title">JavaScript</p>
+        <div class="progress">
+          <div class="progress-bar" style="width: 80%;">80%</div>
+        </div>
+      </div>
+      <div class="col-md-4 skill-bar">
+        <p class="skill-title">Bootstrap</p>
+        <div class="progress">
+          <div class="progress-bar" style="width: 85%;">85%</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+  <div class="container">
+    <h2>Contact Me</h2>
+    <p><i class="fa fa-envelope"></i> Email: sajjadpatel92@gmail.com</p>
+    <p><i class="fa fa-phone"></i> Phone: +91 9427878651</p>
+    <p><i class="fa-brands fa-linkedin"></i> LinkedIn: <a href="#">linkedin.com/in/sajjadpatel</a></p>
+    <p><i class="fa-brands fa-github"></i> GitHub: <a href="#">github.com/sajjadpatel</a></p>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  © 2025 Sajjad Patel. All Rights Reserved.
+</footer>
+
+</body>
+</html>
